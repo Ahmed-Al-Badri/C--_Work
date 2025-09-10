@@ -1,0 +1,11 @@
+reading archive file: "long_name.viktar"
+Contents of viktar file: long_name.viktar
+	file name: random-333-with-a-long
+		mode:		-rwxr-xr-x
+		user:		albadri
+		group:		them
+		size:		333
+		mtime:		1980-12-05 03:03:06 PST
+		atime:		1969-12-31 16:00:00 PST
+		md5 sum header:	a7302f48747e9f577d6917e4dcac3a2b
+		md5 sum data:	e3bb19d72ebf25848f1ac05d93476d69
